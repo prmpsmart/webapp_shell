@@ -24,7 +24,7 @@ export function GettingStarted() {
   return (
     <>
       <h1>Getting started</h1>
-      <p className="lead">Python 3.13 or newer. A backend, a compiled frontend and about fifteen lines.</p>
+      <p className="lead">Python 3.12 or newer. A backend, a compiled frontend and about fifteen lines.</p>
       <h2>Install</h2>
       <CodeBlock code={INSTALL} language={Language.Shell} />
       <h2>The launcher</h2>

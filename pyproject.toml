@@ -4,10 +4,10 @@ build-backend = "hatchling.build"
 
 [project]
 name = "webapp-shell"
-version = "0.2"
+version = "0.3"
 description = "A desktop window for a web app made of a Python backend and a compiled frontend."
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.12"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "Miracle Apata", email = "prmpsmart@gmail.com" }]  # "prmpsmart" is the handle
@@ -20,6 +20,7 @@ classifiers = [
     "Operating System :: Microsoft :: Windows",
     "Operating System :: POSIX :: Linux",
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Topic :: Software Development :: Libraries :: Application Frameworks",
     "Typing :: Typed",
@@ -54,7 +55,7 @@ pythonpath = ["src", "tests"]
 
 [tool.ruff]
 line-length = 120
-target-version = "py313"
+target-version = "py312"
 src = ["src", "tests", "examples/minimal", "examples/site"]
 
 [tool.ruff.lint]
@@ -64,5 +65,5 @@ ignore = ["E501", "RUF001", "RUF002", "RUF003"]
 [tool.pyright]
 include = ["src", "examples/minimal", "examples/site/app.py", "examples/site/native_functions.py", "examples/site/docs_backend"]
 typeCheckingMode = "strict"  # the library and the examples; the tests use fakes that are not the real types
-pythonVersion = "3.13"
+pythonVersion = "3.12"
 extraPaths = ["src", "tests", "examples/minimal", "examples/site"]  # where `webapp_shell`, `fake_backend` and the examples live

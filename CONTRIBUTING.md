@@ -4,7 +4,7 @@ Thank you for helping. The library is small and typed on purpose; these are the 
 
 ## Set up
 
-Python 3.13 or newer, and Node (only for the documentation site and the Markdown checks).
+Python 3.12 or newer, and Node (only for the documentation site and the Markdown checks).
 
 ```sh
 git clone https://github.com/prmpsmart/webapp_shell.git

@@ -1,3 +1,3 @@
-# 0.2
+# 0.3
 
-- **README:** every link in it is now absolute (to the repository on GitHub), so the links work on the PyPI page, where a relative link led to a 404. The backend example is complete, and freezing and the `freeze` extra are mentioned. A test keeps relative links out of the README.
+- **Python 3.12** is supported (0.1 and 0.2 required 3.13). CI runs the checks on 3.12 and 3.13.
